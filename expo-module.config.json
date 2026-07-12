@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoRootDetectionModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.rootdetection.ExpoRootDetectionModule"]
+  }
+}
